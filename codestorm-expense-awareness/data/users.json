@@ -1,0 +1,10 @@
+[
+    {
+        "id": "usr_demo",
+        "name": "Alex (CodeStorm)",
+        "email": "alex@gmail.com",
+        "password": "codestorm123",
+        "monthly_budget": 15000,
+        "budget_configured": true
+    }
+]
